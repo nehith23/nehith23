@@ -1,9 +1,9 @@
 # Hi, I'm Nehith Sai Vemulapalli 👋
-## Master's graduate in Robotics & AI from UCL, specializing in 3D Reconstruction, SLAM, and Multi-Agent Systems. Published author with 4 peer-reviewed papers, bridging theoretical algorithm design with practical ROS2 implementation.
+## Robotics engineer and MSc Robotics & AI graduate from UCL, working on perception, SLAM, 3D vision and robot learning. Published author with 4 peer-reviewed papers, building on real data with honest baselines.
 
-🎓 Recent MSc graduate in Robotics & AI from UCL  
-🔭 Currently exploring robotics perception and sim-to-real transfer 
-👀 Actively looking for roles in Robotics, Computer Vision, and AI Research  
+🎓 MSc Robotics & AI, UCL (Merit)  
+🔭 Currently building a visual SLAM rover from raw components and working on robot learning  
+👀 Looking for robotics perception, autonomy and robot learning roles in the UK  
 📍 Based in London, UK  
 📫 Reach me at [vemulapallinehith@gmail.com](mailto:vemulapallinehith@gmail.com)
 ---
@@ -12,13 +12,15 @@
 ![ROS2](https://img.shields.io/badge/ROS2-22314E?style=flat&logo=ros&logoColor=white)
 ![Gazebo](https://img.shields.io/badge/Gazebo-FF6600?style=flat&logoColor=white)
 ![PyBullet](https://img.shields.io/badge/PyBullet-3776AB?style=flat&logoColor=white)
-![Webots](https://img.shields.io/badge/Webots-007ACC?style=flat&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat&logo=raspberrypi&logoColor=white)
 ### Computer Vision & SLAM
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
 ![COLMAP](https://img.shields.io/badge/COLMAP-00599C?style=flat&logoColor=white)
 ![Open3D](https://img.shields.io/badge/Open3D-FF6F00?style=flat&logoColor=white)
+![ORB-SLAM2](https://img.shields.io/badge/ORB--SLAM2-4B8BBE?style=flat&logoColor=white)
+![Gaussian Splatting](https://img.shields.io/badge/3D%20Gaussian%20Splatting-6A1B9A?style=flat&logoColor=white)
 ### Machine Learning
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
@@ -34,14 +36,10 @@
 ---
 ## 📄 Research Publications
 **Peer-Reviewed:**
-- Vemulapalli, N. S. (2025). Strategic Network Intervention: Simulating and Blocking Contagion Spread Using Dominating Sets. *World Congress on Smart Computing*, pp. 109–122.
-- Vemulapalli, N. S. (2024). Reinforcement Learning-Based Autonomous Landing of AirSim Simulated Quadcopter in Unreal Engine. *IEEE ICCCNT 2024*.
-- Vemulapalli, N. S. (2024). Application of Unsupervised Learning in Detecting Behavioural Patterns in E-commerce Customers. *ICDSMLA 2024*, Vol. 1, pp. 1208–1217.
-- Vemulapalli, N. S. (2023). Face Detection with Landmark using YOLOv8. *IEEE ICEFEET 2023*.
-
-**In Preparation:**
-- Hybrid 3D Reconstruction Pipeline for Cultural Heritage Preservation in Extreme Environments *(Target: 3DV / Heritage Science)*
-- Self-Reconfigurable Robots for Space Exploration *(Target: ICRA)*
+- Vemulapalli, N. S. et al. (2025). Strategic Network Intervention: Simulating and Blocking Contagion Spread Using Dominating Sets. *World Congress on Smart Computing*, pp. 109–122.
+- Vemulapalli, N. S. et al. (2024). Reinforcement Learning-Based Autonomous Landing of AirSim Simulated Quadcopter in Unreal Engine. *IEEE ICCCNT 2024*.
+- Vemulapalli, N. S. et al. (2024). Application of Unsupervised Learning in Detecting Behavioural Patterns in E-commerce Customers. *ICDSMLA 2024*, Vol. 1, pp. 1208–1217.
+- Vemulapalli, N. S. et al. (2023). Face Detection with Landmark using YOLOv8. *IEEE ICEFEET 2023*.
 ---
 ## 🤝 Connect With Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/nehith-v)
