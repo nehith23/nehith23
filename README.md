@@ -6,7 +6,9 @@
 👀 Looking for robotics perception, autonomy and robot learning roles in the UK  
 📍 Based in London, UK  
 📫 Reach me at [vemulapallinehith@gmail.com](mailto:vemulapallinehith@gmail.com)
+
 ---
+
 ## 🛠️ Tech Stack
 ### Robotics & Simulation
 ![ROS2](https://img.shields.io/badge/ROS2-22314E?style=flat&logo=ros&logoColor=white)
@@ -33,14 +35,18 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+
 ---
+
 ## 📄 Research Publications
 **Peer-Reviewed:**
 - Vemulapalli, N. S. et al. (2025). Strategic Network Intervention: Simulating and Blocking Contagion Spread Using Dominating Sets. *World Congress on Smart Computing*, pp. 109–122.
 - Vemulapalli, N. S. et al. (2024). Reinforcement Learning-Based Autonomous Landing of AirSim Simulated Quadcopter in Unreal Engine. *IEEE ICCCNT 2024*.
 - Vemulapalli, N. S. et al. (2024). Application of Unsupervised Learning in Detecting Behavioural Patterns in E-commerce Customers. *ICDSMLA 2024*, Vol. 1, pp. 1208–1217.
 - Vemulapalli, N. S. et al. (2023). Face Detection with Landmark using YOLOv8. *IEEE ICEFEET 2023*.
+
 ---
+
 ## 🤝 Connect With Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/nehith-v)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=github&logoColor=white)](https://nehith.dev)
